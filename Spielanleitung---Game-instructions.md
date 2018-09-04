@@ -1,4 +1,4 @@
-== Spielanleitung
+# Spielanleitung
 
 Nach dem die Applikation gestartet hat, hat man die Möglichkeit das Spiel zu spielen, die Rangliste anzuschauen oder die Applikation zu beenden. Wenn man das Spiel startet, erscheint dieser Bildschirm:
 
